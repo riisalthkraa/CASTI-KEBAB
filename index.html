@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casti Kebab | L'Excellence Oriental à Castillon-la-Bataille</title>
+    <meta name="description" content="Découvrez l'expérience culinaire ultime chez Casti Kebab - Cuisine oriental authentique et moderne">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='48' y='10' width='4' height='80' fill='%23FFD700' rx='2'/%3E%3Cellipse cx='50' cy='25' rx='18' ry='8' fill='%23FF6B35'/%3E%3Cellipse cx='50' cy='40' rx='20' ry='9' fill='%23FF6B35'/%3E%3Cellipse cx='50' cy='55' rx='19' ry='8' fill='%23FF6B35'/%3E%3Cellipse cx='50' cy='70' rx='17' ry='8' fill='%23FF6B35'/%3E%3Cpath d='M48 8 L50 2 L52 8 Z' fill='%23FFD700'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Floating Call Button -->
+    <a href="tel:+33780605446" class="floating-call-btn" aria-label="Appelez-nous">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span class="call-text">Appelez-nous</span>
+        <div class="call-pulse"></div>
+    </a>
+
+    <!-- Loader -->
+    <div class="loader-wrapper">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">CASTI KEBAB</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">
+                    <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Brochette centrale -->
+                        <rect x="48" y="10" width="4" height="80" fill="url(#logoGrad1)" rx="2"/>
+
+                        <!-- Morceaux de viande (kebab) -->
+                        <ellipse cx="50" cy="25" rx="18" ry="8" fill="url(#logoGrad2)"/>
+                        <ellipse cx="50" cy="25" rx="16" ry="6" fill="#D4421F" opacity="0.6"/>
+
+                        <ellipse cx="50" cy="40" rx="20" ry="9" fill="url(#logoGrad2)"/>
+                        <ellipse cx="50" cy="40" rx="18" ry="7" fill="#D4421F" opacity="0.6"/>
+
+                        <ellipse cx="50" cy="55" rx="19" ry="8" fill="url(#logoGrad2)"/>
+                        <ellipse cx="50" cy="55" rx="17" ry="6" fill="#D4421F" opacity="0.6"/>
+
+                        <ellipse cx="50" cy="70" rx="17" ry="8" fill="url(#logoGrad2)"/>
+                        <ellipse cx="50" cy="70" rx="15" ry="6" fill="#D4421F" opacity="0.6"/>
+
+                        <!-- Highlights pour effet grillé -->
+                        <ellipse cx="50" cy="25" rx="8" ry="3" fill="#FFB088" opacity="0.4"/>
+                        <ellipse cx="50" cy="40" rx="9" ry="3" fill="#FFB088" opacity="0.4"/>
+                        <ellipse cx="50" cy="55" rx="8" ry="3" fill="#FFB088" opacity="0.4"/>
+                        <ellipse cx="50" cy="70" rx="7" ry="3" fill="#FFB088" opacity="0.4"/>
+
+                        <!-- Pointe de brochette -->
+                        <path d="M48 8 L50 2 L52 8 Z" fill="url(#logoGrad1)"/>
+
+                        <defs>
+                            <linearGradient id="logoGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1"/>
+                                <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1"/>
+                            </linearGradient>
+                            <linearGradient id="logoGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:1"/>
+                                <stop offset="50%" style="stop-color:#D4421F;stop-opacity:1"/>
+                                <stop offset="100%" style="stop-color:#F77F00;stop-opacity:1"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </span>
+                <div class="logo-text">
+                    <h1>CASTI KEBAB</h1>
+                    <span class="logo-subtitle">Depuis 2020</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-text="Accueil">Accueil</a></li>
+                <li><a href="#experience" class="nav-link" data-text="Expérience">Expérience</a></li>
+                <li><a href="#menu" class="nav-link" data-text="Menu">Menu</a></li>
+                <li><a href="#signature" class="nav-link" data-text="Signature">Signature</a></li>
+                <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+            </ul>
+            <a href="#order" class="cta-button">
+                <span>Commander</span>
+                <div class="cta-glow"></div>
+            </a>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section avec Video Background -->
+    <section id="home" class="hero">
+        <div class="hero-video-container">
+            <div class="video-overlay"></div>
+            <!-- Placeholder for video - remplacez par votre vidéo -->
+            <div class="video-placeholder"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge" data-scroll data-scroll-speed="2">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="display: inline-block; vertical-align: middle;">
+                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                </svg>
+                Castillon-la-Bataille
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="display: inline-block; vertical-align: middle;">
+                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                </svg>
+            </div>
+
+            <h1 class="hero-title" data-scroll data-scroll-speed="1">
+                <span class="line">
+                    <span class="word">L'ART</span>
+                </span>
+                <span class="line">
+                    <span class="word gradient-text">CULINAIRE</span>
+                </span>
+                <span class="line">
+                    <span class="word">ORIENTAL</span>
+                </span>
+            </h1>
+
+            <p class="hero-subtitle" data-scroll data-scroll-speed="0.5">
+                Une expérience gastronomique qui transcende les traditions
+            </p>
+
+            <div class="hero-cta" data-scroll data-scroll-speed="0.8">
+                <a href="#menu" class="btn-primary">
+                    <span>Découvrir le Menu</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10h12m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </a>
+                <a href="#experience" class="btn-secondary">
+                    <span>Notre Histoire</span>
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">Clients Satisfaits</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Spécialités</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Années d'Excellence</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll</p>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <div class="section-header-alt">
+                <span class="section-label">Notre Histoire</span>
+                <h2 class="section-title-large">
+                    Une passion devenue <br>
+                    <span class="gradient-text">Excellence</span>
+                </h2>
+            </div>
+
+            <div class="experience-grid">
+                <div class="experience-card glass-card" data-tilt>
+                    <div class="card-icon">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="url(#iconGradient)" stroke-width="1.5">
+                            <circle cx="12" cy="8" r="6"/>
+                            <path d="M12 14L12 2"/>
+                            <path d="M8 20L12 14L16 20"/>
+                            <defs>
+                                <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FF6B35"/>
+                                    <stop offset="100%" style="stop-color:#F77F00"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Authenticité Garantie</h3>
+                    <p>Recettes traditionnelles transmises de génération en génération, respectant l'héritage culinaire oriental</p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="experience-card glass-card" data-tilt>
+                    <div class="card-icon">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="url(#iconGradient2)" stroke-width="1.5">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                            <defs>
+                                <linearGradient id="iconGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FF6B35"/>
+                                    <stop offset="100%" style="stop-color:#F77F00"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Ingrédients Premium</h3>
+                    <p>Sélection quotidienne de produits frais et locaux pour une qualité irréprochable</p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="experience-card glass-card" data-tilt>
+                    <div class="card-icon">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="url(#iconGradient3)" stroke-width="1.5">
+                            <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z"/>
+                            <defs>
+                                <linearGradient id="iconGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FF6B35"/>
+                                    <stop offset="100%" style="stop-color:#F77F00"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Innovation Continue</h3>
+                    <p>Alliant tradition et modernité pour créer des saveurs uniques et inoubliables</p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="experience-card glass-card" data-tilt>
+                    <div class="card-icon">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="url(#iconGradient4)" stroke-width="1.5">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+                            <path d="M2 17L12 22L22 17"/>
+                            <path d="M2 12L12 17L22 12"/>
+                            <defs>
+                                <linearGradient id="iconGradient4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FF6B35"/>
+                                    <stop offset="100%" style="stop-color:#F77F00"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Service d'Exception</h3>
+                    <p>Chaque commande préparée avec soin, rapidité et professionnalisme</p>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="parallax-bg parallax-1"></div>
+    </section>
+
+    <!-- Menu Section 3D -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-label">Nos Créations</span>
+                <h2 class="section-title-large">
+                    Le Menu <span class="gradient-text">Signature</span>
+                </h2>
+                <p class="section-description">Des saveurs authentiques sublimées par notre savoir-faire</p>
+            </div>
+
+            <!-- Menu Filters -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">
+                    <span>Tout Voir</span>
+                </button>
+                <button class="filter-btn" data-filter="kebabs">
+                    <span>Kebabs</span>
+                </button>
+                <button class="filter-btn" data-filter="tacos">
+                    <span>Tacos</span>
+                </button>
+                <button class="filter-btn" data-filter="burgers">
+                    <span>Burgers</span>
+                </button>
+                <button class="filter-btn" data-filter="assiettes">
+                    <span>Assiettes</span>
+                </button>
+            </div>
+
+            <!-- Menu Grid 3D -->
+            <div class="menu-grid-3d">
+                <!-- Kebabs -->
+                <div class="menu-card-3d glass-card" data-category="kebabs" data-tilt-full>
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=800&q=80&fit=crop" alt="Kebab Premium Galette" loading="lazy">
+                        <div class="card-badge">Bestseller</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Kebab Premium Galette</h3>
+                            <div class="price-tag">
+                                <span class="price">6.50€</span>
+                            </div>
+                        </div>
+                        <p class="menu-description">Viande marinée 24h, légumes croquants, sauce maison secrète</p>
+                        <div class="menu-options">
+                            <span class="option-pill">Normal 6.50€</span>
+                            <span class="option-pill">Maxi 8.00€</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="menu-card-3d glass-card" data-category="kebabs" data-tilt-full>
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80&fit=crop" alt="Kebab Pain Artisanal" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Kebab Pain Artisanal</h3>
+                            <div class="price-tag">
+                                <span class="price">7.00€</span>
+                            </div>
+                        </div>
+                        <p class="menu-description">Pain fait maison, viande tendre, crudités du jour</p>
+                        <div class="menu-options">
+                            <span class="option-pill">Normal 7.00€</span>
+                            <span class="option-pill">Maxi 8.50€</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="menu-card-3d glass-card" data-category="kebabs" data-tilt-full>
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1603729362753-f8162ac6c3df?w=800&q=80&fit=crop" alt="Kebab XL Signature" loading="lazy">
+                        <div class="card-badge special">Chef's Choice</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Kebab XL Signature</h3>
+                            <div class="price-tag gold">
+                                <span class="price">10.00€</span>
+                            </div>
+                        </div>
+                        <p class="menu-description">Format royal, double viande, frites croustillantes, sauces multiples</p>
+                        <div class="menu-options">
+                            <span class="option-pill special">Format XXL</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <!-- Tacos -->
+                <div class="menu-card-3d glass-card" data-category="tacos" data-tilt-full>
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800&q=80&fit=crop" alt="Tacos 1 Viande" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Tacos 1 Viande</h3>
+                            <div class="price-tag">
+                                <span class="price">7.00€</span>
+                            </div>
+                        </div>
+                        <p class="menu-description">Galette grillée, viande au choix, frites, fromage fondu</p>
+                        <div class="menu-options">
+                            <span class="option-pill">Poulet</span>
+                            <span class="option-pill">Veau</span>
+                            <span class="option-pill">Mixte</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="menu-card-3d glass-card" data-category="tacos" data-tilt-full>
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=800&q=80&fit=crop" alt="Tacos 2 Viandes" loading="lazy">
+                        <div class="card-badge">Populaire</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Tacos 2 Viandes</h3>
+                            <div class="price-tag">
+                                <span class="price">8.50€</span>
+                            </div>
+                        </div>
+                        <p class="menu-description">Double plaisir, double saveur, expérience ultime</p>
+                        <div class="menu-options">
+                            <span class="option-pill">2 viandes au choix</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="menu-card-3d glass-card" data-category="tacos" data-tilt-full>
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1613514785940-daed07799d9b?w=800&q=80&fit=crop" alt="Tacos 3 Viandes XL" loading="lazy">
+                        <div class="card-badge special">Premium</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Tacos 3 Viandes XL</h3>
+                            <div class="price-tag gold">
+                                <span class="price">10.00€</span>
+                            </div>
+                        </div>
+                        <p class="menu-description">L'expérience ultime, trio de viandes, explosion de saveurs</p>
+                        <div class="menu-options">
+                            <span class="option-pill special">3 viandes au choix</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <!-- Burgers -->
+                <div class="menu-card-3d glass-card" data-category="burgers" data-tilt-full>
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=800&q=80&fit=crop" alt="Burger Classic Premium" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Burger Classic Premium</h3>
+                            <div class="price-tag">
+                                <span class="price">7.50€</span>
+                            </div>
+                        </div>
+                        <p class="menu-description">Steak haché premium, crudités fraîches, sauce signature</p>
+                        <div class="menu-options">
+                            <span class="option-pill">Steak 100% pur bœuf</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="menu-card-3d glass-card" data-category="burgers" data-tilt-full>
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&q=80&fit=crop" alt="Burger Double Cheese" loading="lazy">
+                        <div class="card-badge">Bestseller</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Burger Double Cheese</h3>
+                            <div class="price-tag">
+                                <span class="price">9.00€</span>
+                            </div>
+                        </div>
+                        <p class="menu-description">Double steak, double fromage, double plaisir</p>
+                        <div class="menu-options">
+                            <span class="option-pill">XXL</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <!-- Assiettes -->
+                <div class="menu-card-3d glass-card" data-category="assiettes" data-tilt-full>
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=800&q=80&fit=crop" alt="Assiette Kebab Royale" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Assiette Kebab Royale</h3>
+                            <div class="price-tag">
+                                <span class="price">11.00€</span>
+                            </div>
+                        </div>
+                        <p class="menu-description">Viande généreuse, frites dorées, salade fraîche, pain maison</p>
+                        <div class="menu-options">
+                            <span class="option-pill">Repas complet</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <div class="menu-card-3d glass-card" data-category="assiettes" data-tilt-full>
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80&fit=crop" alt="Assiette Mixte Signature" loading="lazy">
+                        <div class="card-badge special">Chef's Special</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3>Assiette Mixte Signature</h3>
+                            <div class="price-tag gold">
+                                <span class="price">12.50€</span>
+                            </div>
+                        </div>
+                        <p class="menu-description">Kebab, merguez, frites, salade, sauces, pain - L'excellence</p>
+                        <div class="menu-options">
+                            <span class="option-pill special">Format XXL</span>
+                        </div>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+            </div>
+
+            <!-- Menu Info -->
+            <div class="menu-info glass-card">
+                <div class="info-row">
+                    <div class="info-item">
+                        <h4>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 8px;">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            Viandes Disponibles
+                        </h4>
+                        <p>Poulet • Veau • Mixte • Merguez</p>
+                    </div>
+                    <div class="info-divider"></div>
+                    <div class="info-item">
+                        <h4>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 8px;">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                            Nos Sauces
+                        </h4>
+                        <p>Blanche • Harissa • Algérienne • Samouraï • Ketchup • Mayo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="parallax-bg parallax-2"></div>
+    </section>
+
+    <!-- Signature Section -->
+    <section id="signature" class="signature-section">
+        <div class="container">
+            <div class="signature-grid">
+                <div class="signature-content">
+                    <span class="section-label">Notre Engagement</span>
+                    <h2 class="section-title-large">
+                        La <span class="gradient-text">Signature</span><br>
+                        Casti Kebab
+                    </h2>
+                    <div class="signature-features">
+                        <div class="signature-feature">
+                            <div class="feature-number">01</div>
+                            <div class="feature-text">
+                                <h3>Qualité Suprême</h3>
+                                <p>Sélection rigoureuse de nos fournisseurs locaux et produits 100% halal certifiés</p>
+                            </div>
+                        </div>
+                        <div class="signature-feature">
+                            <div class="feature-number">02</div>
+                            <div class="feature-text">
+                                <h3>Préparation Artisanale</h3>
+                                <p>Chaque plat préparé à la commande avec passion et expertise culinaire</p>
+                            </div>
+                        </div>
+                        <div class="signature-feature">
+                            <div class="feature-number">03</div>
+                            <div class="feature-text">
+                                <h3>Service Excellence</h3>
+                                <p>Rapidité, sourire et satisfaction garantie à chaque commande</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="signature-visual">
+                    <div class="visual-card glass-card">
+                        <div class="visual-image"></div>
+                    </div>
+                    <div class="floating-badge">
+                        <span>★★★★★</span>
+                        <p>Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-label">Contactez-nous</span>
+                <h2 class="section-title-large">
+                    Venez Nous <span class="gradient-text">Découvrir</span>
+                </h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-cards">
+                    <div class="contact-card glass-card" data-tilt>
+                        <div class="contact-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="url(#contactGrad1)" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                                <defs>
+                                    <linearGradient id="contactGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#FF6B35"/>
+                                        <stop offset="100%" style="stop-color:#F77F00"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>Localisation</h3>
+                        <p>59 Rue Victor Hugo<br>33350 Castillon-la-Bataille</p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="contact-card glass-card" data-tilt>
+                        <div class="contact-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="url(#contactGrad2)" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                <defs>
+                                    <linearGradient id="contactGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#FF6B35"/>
+                                        <stop offset="100%" style="stop-color:#F77F00"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>Téléphone</h3>
+                        <p><a href="tel:+33780605446">07 80 60 54 46</a></p>
+                        <small>Commandes & Réservations</small>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="contact-card glass-card" data-tilt>
+                        <div class="contact-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="url(#contactGrad3)" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                                <defs>
+                                    <linearGradient id="contactGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#FF6B35"/>
+                                        <stop offset="100%" style="stop-color:#F77F00"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>Horaires</h3>
+                        <p>Lundi - Dimanche<br>11h30 - 14h30<br>18h00 - 22h30</p>
+                        <div class="card-glow"></div>
+                    </div>
+
+                    <div class="contact-card glass-card" data-tilt>
+                        <div class="contact-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="url(#contactGrad4)" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                                <defs>
+                                    <linearGradient id="contactGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#FF6B35"/>
+                                        <stop offset="100%" style="stop-color:#F77F00"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>Parking Gratuit</h3>
+                        <p>Stationnement facile<br>à proximité</p>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+
+                <div class="map-container glass-card">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2827.384!2d-0.0395!3d44.85577!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12aae0a5e1e2e96d%3A0x6a7e9a4d8f3c5b2a!2s59%20Rue%20Victor%20Hugo%2C%2033350%20Castillon-la-Bataille!5e0!3m2!1sfr!2sfr!4v1234567890"
+                        width="100%"
+                        height="100%"
+                        style="border:0; border-radius: 20px;"
+                        allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order CTA Section -->
+    <section id="order" class="order-section">
+        <div class="order-container">
+            <div class="order-content">
+                <h2>Prêt à Déguster ?</h2>
+                <p>Commandez maintenant et savourez l'excellence</p>
+                <div class="order-buttons">
+                    <a href="tel:+33780605446" class="btn-primary large">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>Commander par Téléphone</span>
+                    </a>
+                    <a href="#menu" class="btn-secondary large">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                        <span>Voir le Menu Complet</span>
+                    </a>
+                </div>
+                <div class="order-features">
+                    <div class="order-feature">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#orderGrad1)" stroke-width="2">
+                            <rect x="1" y="3" width="15" height="13"/>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                            <circle cx="5.5" cy="18.5" r="2.5"/>
+                            <circle cx="18.5" cy="18.5" r="2.5"/>
+                            <defs>
+                                <linearGradient id="orderGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FF6B35"/>
+                                    <stop offset="100%" style="stop-color:#F77F00"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <p>Livraison Rapide</p>
+                    </div>
+                    <div class="order-feature">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#orderGrad2)" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"/>
+                            <circle cx="20" cy="21" r="1"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                            <defs>
+                                <linearGradient id="orderGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FF6B35"/>
+                                    <stop offset="100%" style="stop-color:#F77F00"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <p>Vente à Emporter</p>
+                    </div>
+                    <div class="order-feature">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#orderGrad3)" stroke-width="2">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+                            <line x1="1" y1="10" x2="23" y2="10"/>
+                            <defs>
+                                <linearGradient id="orderGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FF6B35"/>
+                                    <stop offset="100%" style="stop-color:#F77F00"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <p>Paiement Facile</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="floating-shapes">
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="url(#footerGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="url(#footerGrad)" fill-opacity="0.2"/>
+                                <path d="M2 17L12 22L22 17" stroke="url(#footerGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 12L12 17L22 12" stroke="url(#footerGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <defs>
+                                    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#FF6B35"/>
+                                        <stop offset="100%" style="stop-color:#F77F00"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </span>
+                        <h3>CASTI KEBAB</h3>
+                    </div>
+                    <p>L'excellence de la cuisine oriental à Castillon-la-Bataille depuis 2020</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#experience">Notre Histoire</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#signature">Signature</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Horaires</h4>
+                    <ul class="hours-list">
+                        <li>
+                            <span>Lundi - Dimanche</span>
+                            <span>11h30 - 14h30</span>
+                        </li>
+                        <li>
+                            <span></span>
+                            <span>18h00 - 22h30</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>59 Rue Victor Hugo</li>
+                        <li>33350 Castillon-la-Bataille</li>
+                        <li><a href="tel:+33780605446">07 80 60 54 46</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Casti Kebab. Tous droits réservés.</p>
+                <p class="made-with">Fait avec passion pour l'excellence culinaire</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
